@@ -1,0 +1,843 @@
+/* ==========================================================================
+   Skillline Website - Full Project Styles (Student-Friendly & Responsive)
+   ========================================================================== */
+
+/* 1. GLOBAL VARIABLES, FONTS & RESET */
+:root {
+  --orange: #F48C06;
+  --orange-light: #FFF3E3;
+  --blue: #29B6F6;
+  --blue-light: #EBF8FF;
+  --dark-navy: #2F327D;
+  --text-dark: #2F327D;
+  --text-gray: #696984;
+  --hero-bg: #FFF8F0;
+  --light-gray: #F8F9FA;
+  --footer-bg: #252642;
+  --white: #ffffff;
+}
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--dark-navy);
+  font-weight: 600;
+}
+
+/* Reusable Section Utilities */
+.sec-pad {
+  padding: 80px 0;
+}
+.bg-white-sec { background-color: var(--white); }
+.bg-light-gray { background-color: var(--light-gray); }
+.text-orange { color: var(--orange) !important; }
+
+.section-badge {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-gray);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.section-sub {
+  color: var(--text-gray);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.link-more {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  transition: gap 0.2s;
+}
+.link-more:hover {
+  gap: 12px;
+  color: #d77a05;
+}
+
+.section-img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   2. NAVBAR
+   ========================================================================== */
+.navbar {
+  background-color: var(--hero-bg);
+  padding: 20px 0;
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: var(--dark-navy) !important;
+}
+
+.navbar-brand span {
+  color: #00C1B2; 
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  background: var(--orange);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.navbar .nav-link {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-gray) !important;
+  margin: 0 15px;
+}
+
+.navbar .nav-link:hover { 
+  color: var(--orange) !important; 
+}
+
+.login-link {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-gray);
+  text-decoration: none;
+  padding: 10px 30px;
+  background: white;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.btn-signup {
+  background-color: var(--orange);
+  color: #fff !important;
+  border-radius: 50px;
+  padding: 10px 32px;
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+  box-shadow: 0px 6px 14px rgba(244, 140, 6, 0.2);
+}
+
+/* ==========================================================================
+   3. HERO SECTION
+   ========================================================================== */
+.hero-section {
+  background-color: var(--hero-bg);
+  padding: 40px 0 100px 0;
+  border-bottom-left-radius: 50% 12%;
+  border-bottom-right-radius: 50% 12%;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-section h1 .word-studying { color: var(--orange); }
+.hero-section h1 .word-online { color: var(--blue); }
+
+.hero-section p {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin: 20px 0 30px 0;
+}
+
+.btn-started, .btn-orange {
+  background-color: var(--orange);
+  color: #fff !important;
+  border-radius: 50px;
+  padding: 12px 32px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0px 6px 15px rgba(244, 140, 6, 0.2);
+}
+
+.btn-watch {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--dark-navy);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.play-icon {
+  width: 48px;
+  height: 48px;
+  background: white;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--orange);
+  font-size: 1.3rem;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(5px);
+  padding: 12px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--dark-navy);
+}
+.stat-card span {
+  font-size: 0.85rem;
+  color: var(--text-gray);
+}
+
+.stat-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.stat-icon-orange { background-color: var(--orange); }
+.stat-icon-blue { background-color: var(--blue); }
+
+.hero-image-box {
+  position: relative;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.hero-real-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-float-card {
+  position: absolute;
+  background: white;
+  padding: 12px 18px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.06);
+  z-index: 10;
+}
+
+.hero-float-card-left { top: 20%; left: -30px; }
+.hero-float-card-right { bottom: 20%; right: -30px; }
+
+.hero-float-card .card-title { font-weight: 700; font-size: 0.9rem; color: var(--dark-navy); }
+.hero-float-card .card-sub { font-size: 0.8rem; color: var(--text-gray); }
+.ongoing-text { color: #FF5B5B; font-size: 0.75rem; font-weight: 600; margin-top: 2px; }
+
+/* ==========================================================================
+   4. TRUSTED BY LOGOS
+   ========================================================================== */
+.trusted-section {
+  padding: 60px 0;
+  background-color: var(--white);
+}
+
+.trusted-section p {
+  color: var(--text-gray);
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.trusted-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.trusted-logos span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #C4C4C4;
+}
+
+/* ==========================================================================
+   5. ALL IN ONE CLOUD SOFTWARE
+   ========================================================================== */
+.feature-card {
+  background: var(--white);
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.03);
+  height: 100%;
+}
+
+.feature-icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px auto;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.icon-orange { background-color: var(--orange); }
+.icon-blue { background-color: var(--blue); }
+.icon-green { background-color: #00C1B2; }
+
+.feature-card h5 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.feature-card p {
+  color: var(--text-gray);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   6. WHAT IS SKILLLINE (ROLE CARDS)
+   ========================================================================== */
+.role-card {
+  border-radius: 20px;
+  padding: 50px 40px;
+  color: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  min-height: 280px;
+}
+
+.role-card-dark { background-color: var(--dark-navy); }
+.role-card-blue { background-color: var(--blue); }
+
+.role-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.role-card h5 {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.btn-role {
+  text-decoration: none;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.btn-role-yellow { background-color: var(--orange); }
+.btn-role-blue { background-color: rgba(255, 255, 255, 0.2); border: 1px solid white; }
+
+/* ==========================================================================
+   7. OUR AWESOME FEATURES (POINT LOGIC & ROW RE-ALIGNMENT)
+   ========================================================================== */
+.classroom-ui-wrapper {
+  position: relative;
+  padding: 20px;
+}
+
+.classroom-ui-img {
+  width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 5;
+}
+
+/* Decorative backdrop color circles from UI blueprint */
+.bg-circle-decoration {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 1;
+}
+.bg-circle-decoration.top-left {
+  width: 70px;
+  height: 70px;
+  background-color: #33EFA0;
+  top: 0;
+  left: 0;
+  opacity: 0.7;
+}
+.bg-circle-decoration.bottom-right {
+  width: 140px;
+  height: 140px;
+  background-color: #4A4DE6;
+  bottom: -15px;
+  left: 35%;
+  opacity: 0.8;
+}
+
+/* Custom Icons List Configuration from target UI */
+.feature-point {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.fp-icon-box {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.06);
+}
+
+.icon-box-grid { background-color: #FFFFFF; color: var(--dark-navy); }
+.icon-box-layers { background-color: #FFFFFF; color: var(--orange); }
+.icon-box-people { background-color: #FFFFFF; color: var(--blue); }
+
+.feature-point h6 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-gray);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.dark-img-wrap {
+  background-color: #1A1C3D;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.section-img-dark {
+  width: 100%;
+  height: auto;
+}
+
+/* ==========================================================================
+   8. INTEGRATIONS (TOOL GRID)
+   ========================================================================== */
+.tool-card {
+  background: white;
+  padding: 24px 16px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.02);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--dark-navy);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.tool-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+}
+
+/* ==========================================================================
+   9. TESTIMONIALS (FIXED STRUCTURE FOR HEIGHT MATCHING)
+   ========================================================================== */
+.testi-colored {
+  color: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testi-orange { background-color: var(--orange); }
+.testi-blue { background-color: var(--dark-navy); }
+
+.quote-mark {
+  font-size: 3.5rem;
+  font-family: 'Poppins', sans-serif;
+  line-height: 0.1;
+  color: rgba(255, 255, 255, 0.25);
+  margin-bottom: 10px;
+}
+
+.testi-colored p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.testi-card.testi-with-photo {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testi-photo {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.testi-card p {
+  padding: 20px 25px 10px 25px;
+  font-size: 0.92rem;
+  color: var(--text-gray);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.stars {
+  color: #FFC107;
+  font-size: 0.85rem;
+}
+
+.testi-avatar {
+  width: 44px;
+  height: 44px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.testi-reviewer { font-weight: 600; font-size: 0.95rem; }
+.testi-role { font-size: 0.8rem; opacity: 0.8; }
+
+/* ==========================================================================
+   10. LATEST NEWS & RESOURCES (CLEAN IMAGE ALIGNMENT)
+   ========================================================================== */
+.main-news-wrapper {
+  text-align: left;
+}
+
+.main-news-img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 24px;
+  display: block;
+}
+
+.main-news-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--dark-navy);
+  margin: 15px 0 12px 0;
+  line-height: 1.4;
+}
+
+.main-news-desc {
+  color: var(--text-gray);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.link-more-underline {
+  color: var(--text-gray);
+  font-weight: 500;
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+
+/* Mini Item List Configuration */
+.mini-news-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.mini-news-img-box {
+  width: 130px;
+  height: 100px;
+  min-width: 130px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.bg-orange-light { background-color: var(--orange-light); }
+.bg-green-light { background-color: #E6F9F8; }
+.bg-blue-light { background-color: var(--blue-light); }
+
+.mini-news-content h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 4px 0 6px 0;
+  color: var(--dark-navy);
+}
+
+.mini-news-content p {
+  color: var(--text-gray);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.news-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-yellow { background: var(--orange-light); color: var(--orange); }
+.badge-orange { background: #FFEBEB; color: #FF5B5B; }
+.badge-green { background: #E6F9F8; color: #00C1B2; }
+.badge-blue { background: var(--blue-light); color: var(--blue); }
+
+/* ==========================================================================
+   11. REAL UI FOOTER BLOCK (MATCHES USER SCREENSHOT EXCLUSIVELY)
+   ========================================================================== */
+.real-ui-footer {
+  background-color: #1F213A; /* Dark shade from target image */
+  color: #8C8EAC;
+  padding: 60px 0 40px 0;
+  font-size: 0.9rem;
+}
+
+/* Brand display combo styling */
+.footer-brand-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.brand-display {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-square {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #5468FF;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5468FF;
+}
+
+.icon-tilt {
+  transform: rotate(45deg);
+  font-size: 0.75rem;
+}
+
+.brand-txt {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.5px;
+}
+.brand-txt span { color: #00D2C4; }
+
+.brand-divider {
+  width: 1px;
+  height: 40px;
+  background-color: #434661;
+}
+
+.brand-subtitle {
+  text-align: left;
+  font-size: 0.9rem;
+  color: #A3A5C5;
+  line-height: 1.3;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Subscription Form controls layout */
+.subscribe-label {
+  color: #C2C4E3;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.footer-subscribe-box {
+  display: flex;
+  max-width: 420px;
+  width: 100%;
+  position: relative;
+}
+
+.footer-subscribe-box input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #434661;
+  border-radius: 50px;
+  padding: 12px 140px 12px 24px;
+  color: white;
+  font-size: 0.9rem;
+}
+.footer-subscribe-box input::placeholder { color: #5B5D7C; }
+.footer-subscribe-box input:focus { outline: none; border-color: #5468FF; }
+
+.footer-subscribe-box button {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  bottom: 5px;
+  background: #4E54FF;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 0 24px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.footer-subscribe-box button:hover { background: #3b41e6; }
+
+/* Links metadata alignments row */
+.footer-bottom-links a {
+  color: #9AA0C3;
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: color 0.15s;
+}
+.footer-bottom-links a:hover { color: white; }
+
+.link-separator {
+  color: #3B3E5C;
+  font-size: 0.85rem;
+}
+
+.copyright-label {
+  font-size: 0.82rem;
+  color: #636688;
+}
+
+/* ==========================================================================
+   12. MEDIA QUERIES (MOBILE FIXES)
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .sec-pad { padding: 60px 0; }
+  
+  .navbar-collapse {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+    margin-top: 15px;
+  }
+  .navbar-nav { margin-bottom: 20px; }
+
+  .hero-section {
+    text-align: center;
+    padding-bottom: 60px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+  .hero-section h1 { font-size: 2.2rem; }
+  .hero-section .d-flex { justify-content: center; }
+  
+  .hero-image-box { margin-top: 40px; }
+  .hero-float-card-left { left: 10px; }
+  .hero-float-card-right { right: 10px; }
+  
+  .trusted-logos { gap: 24px; }
+  .role-card { min-height: auto; padding: 40px 24px; }
+  
+  .mini-news-item { flex-direction: column; }
+  .mini-news-img-box { width: 100%; height: 140px; }
+  .testi-photo { height: 200px; }
+
+  .footer-brand-wrap { flex-direction: column; gap: 10px; }
+  .brand-divider { display: none; }
+  .brand-subtitle { text-align: center; }
+}
